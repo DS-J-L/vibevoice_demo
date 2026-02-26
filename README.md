@@ -24,7 +24,7 @@ https://colab.research.google.com/github/microsoft/VibeVoice/blob/main/demo/vibe
 1. 링크 열고 노트북 상단부터 셀을 순서대로 실행
 2. 텍스트 채워넣고 화자 선택 
 3. 실행 후 오디오 출력 확인
-4. 다른 긴 문장도 넣어 실행해서 말이 빨리 시작되는 것을 체감하기
+4. 다른 긴 문장도 넣어 실행해서 말이 빨리 시작되는 것을 체감
 
 ## 📚 VibeVoice 참고문헌
 - https://bit.ly/vibevoice
